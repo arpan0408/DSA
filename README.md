@@ -67,3 +67,15 @@ Feel free to open an issue or submit a pull request.
 
 ## 📜 License
 Licensed under the MIT License – free to use for learning and practice.
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Two Pointers
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3884-first-matching-character-from-both-ends](https://github.com/arpan0408/DSA/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3884-first-matching-character-from-both-ends](https://github.com/arpan0408/DSA/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+<!---LeetCode Topics End-->
