@@ -67,3 +67,15 @@ Feel free to open an issue or submit a pull request.
 
 ## 📜 License
 Licensed under the MIT License – free to use for learning and practice.
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Math
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1360-number-of-days-between-two-dates](https://github.com/arpan0408/DSA/tree/main/1360-number-of-days-between-two-dates/) | Easy |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1360-number-of-days-between-two-dates](https://github.com/arpan0408/DSA/tree/main/1360-number-of-days-between-two-dates/) | Easy |
+<!---LeetCode Topics End-->
