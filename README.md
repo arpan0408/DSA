@@ -67,11 +67,3 @@ Feel free to open an issue or submit a pull request.
 
 ## 📜 License
 Licensed under the MIT License – free to use for learning and practice.
-
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Graph Theory
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [1791-find-center-of-star-graph](https://github.com/arpan0408/DSA/tree/main/1791-find-center-of-star-graph/) | Easy |
-<!---LeetCode Topics End-->
