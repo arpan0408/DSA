@@ -67,3 +67,19 @@ Feel free to open an issue or submit a pull request.
 
 ## 📜 License
 Licensed under the MIT License – free to use for learning and practice.
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Math
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3894-traffic-signal-color](https://github.com/arpan0408/DSA/tree/main/3894-traffic-signal-color/) | Easy |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3894-traffic-signal-color](https://github.com/arpan0408/DSA/tree/main/3894-traffic-signal-color/) | Easy |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3894-traffic-signal-color](https://github.com/arpan0408/DSA/tree/main/3894-traffic-signal-color/) | Easy |
+<!---LeetCode Topics End-->
