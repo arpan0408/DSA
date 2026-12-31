@@ -67,23 +67,3 @@ Feel free to open an issue or submit a pull request.
 
 ## 📜 License
 Licensed under the MIT License – free to use for learning and practice.
-
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Array
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [3842-toggle-light-bulbs](https://github.com/arpan0408/DSA/tree/main/3842-toggle-light-bulbs/) | Easy |
-## Hash Table
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [3842-toggle-light-bulbs](https://github.com/arpan0408/DSA/tree/main/3842-toggle-light-bulbs/) | Easy |
-## Sorting
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [3842-toggle-light-bulbs](https://github.com/arpan0408/DSA/tree/main/3842-toggle-light-bulbs/) | Easy |
-## Simulation
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [3842-toggle-light-bulbs](https://github.com/arpan0408/DSA/tree/main/3842-toggle-light-bulbs/) | Easy |
-<!---LeetCode Topics End-->
