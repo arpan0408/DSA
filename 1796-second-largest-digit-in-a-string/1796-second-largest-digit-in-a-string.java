@@ -1,11 +1,18 @@
 class Solution {
     public int secondHighest(String s) {
-        List<Integer> list = new ArrayList<>();
+        int highest = -1, second_high = -1;
+
         for(char ch : s.toCharArray()){
-            if(Character.isDigit(ch) && !list.contains(ch - '0'))
-                list.add(ch - '0');
+            if(Character.isDigit(ch)){
+                int num = ch - '0';
+                if(highest < num){
+                    second_high = highest;
+                    highest = num;
+                }else if(num > second_high && highest > num){
+                    second_high = num;
+                }
+            }
         }
-        Collections.sort(list, Collections.reverseOrder());
-        return list.size() >= 2 ? list.get(1) : -1;
+        return second_high;
     }
 }
