@@ -67,15 +67,3 @@ Feel free to open an issue or submit a pull request.
 
 ## 📜 License
 Licensed under the MIT License – free to use for learning and practice.
-
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Hash Table
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [1796-second-largest-digit-in-a-string](https://github.com/arpan0408/DSA/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
-## String
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [1796-second-largest-digit-in-a-string](https://github.com/arpan0408/DSA/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
-<!---LeetCode Topics End-->
